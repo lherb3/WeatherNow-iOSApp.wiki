@@ -1,0 +1,5 @@
+In order to run this project, please generate a weather api here...
+
+https://openweathermap.org/api
+
+- Larry Herb III
